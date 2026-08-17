@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Selva Sonora — Sello independiente de música emergente</title>
+  <meta name="description" content="Selva Sonora es un netlabel que impulsa música electro-tropical y experimental emergente de Latinoamérica. Explora lanzamientos, artistas y envía tu demo." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <header class="top">
+    <div class="container top__bar">
+      <a href="index.html" class="marca">
+        <img src="img/marca.svg" alt="" width="32" height="32" />
+        <span>
+          Selva Sonora
+          <span class="marca__eyebrow">Netlabel · Bucaramanga</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav">
+        <a href="index.html" aria-current="page">Inicio</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="contacto.html">Envía tu demo</a>
+        <a href="contacto.html#suscripcion" class="nav__cta">Suscribirme</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <p class="hero__eyebrow">Lanzamiento №014 · fuera ya</p>
+        <h1>El sonido nace en la <em>espesura</em>.</h1>
+        <p class="hero__lead">
+          Grabamos, curamos y publicamos música electro-tropical y experimental de artistas
+          emergentes en Colombia y la región. Nada de fórmulas: cada lanzamiento es un
+          organismo distinto que crece a su propio ritmo.
+        </p>
+
+        <div class="hero__actions">
+          <a href="catalogo.html" class="btn btn--primary">Explorar el catálogo</a>
+          <a href="contacto.html" class="btn btn--ghost">Enviar mi demo</a>
+        </div>
+
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <strong>37</strong>
+            <span>Lanzamientos</span>
+          </div>
+          <div class="hero__stat">
+            <strong>21</strong>
+            <span>Artistas activos</span>
+          </div>
+          <div class="hero__stat">
+            <strong>6</strong>
+            <span>Géneros propios</span>
+          </div>
+          <div class="hero__stat">
+            <strong>2019</strong>
+            <span>En la espesura desde</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divisor" role="presentation"></div>
+
+    <!-- LANZAMIENTOS -->
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="section__eyebrow">Feed</p>
+            <h2>Lanzamientos recientes</h2>
+          </div>
+          <p>Ocho pistas seleccionadas de nuestros últimos EPs. El catálogo completo vive del otro lado del menú.</p>
+        </div>
+
+        <div class="feed">
+          <article class="pista">
+            <div class="caratula tono-1"><span>SS·014</span></div>
+            <h3>Río Interior</h3>
+            <div class="pista__meta"><span class="pista__genero">Cumbia digital</span><span>4:12</span></div>
+          </article>
+
+          <article class="pista">
+            <div class="caratula tono-2"><span>SS·013</span></div>
+            <h3>Dosel</h3>
+            <div class="pista__meta"><span class="pista__genero">Ambient selva</span><span>6:45</span></div>
+          </article>
+
+          <article class="pista">
+            <div class="caratula tono-3"><span>SS·012</span></div>
+            <h3>Caney</h3>
+            <div class="pista__meta"><span class="pista__genero">Techno Caribe</span><span>5:03</span></div>
+          </article>
+
+          <article class="pista">
+            <div class="caratula tono-4"><span>SS·011</span></div>
+            <h3>Marea Baja</h3>
+            <div class="pista__meta"><span class="pista__genero">Dub andino</span><span>4:58</span></div>
+          </article>
+
+          <article class="pista">
+            <div class="caratula tono-5"><span>SS·010</span></div>
+            <h3>Bejuco</h3>
+            <div class="pista__meta"><span class="pista__genero">Folk experimental</span><span>3:37</span></div>
+          </article>
+
+          <article class="pista">
+            <div class="caratula tono-6"><span>SS·009</span></div>
+            <h3>Tambora Digital</h3>
+            <div class="pista__meta"><span class="pista__genero">Tropical bass</span><span>4:21</span></div>
+          </article>
+
+          <article class="pista">
+            <div class="caratula tono-2"><span>SS·008</span></div>
+            <h3>Cordillera</h3>
+            <div class="pista__meta"><span class="pista__genero">Ambient selva</span><span>7:02</span></div>
+          </article>
+
+          <article class="pista">
+            <div class="caratula tono-4"><span>SS·007</span></div>
+            <h3>Guácharo</h3>
+            <div class="pista__meta"><span class="pista__genero">Dub andino</span><span>5:19</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CÓMO FUNCIONA -->
+    <section class="section" style="background: var(--bg-soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="section__eyebrow">Proceso</p>
+            <h2>Así entra tu música a la selva</h2>
+          </div>
+        </div>
+
+        <div class="proceso">
+          <div class="proceso__paso">
+            <h3>1. Nos envías tu demo</h3>
+            <p>Completa el formulario con dos o tres pistas, el género y una línea sobre tu propuesta. Sin contratos raros, sin letras pequeñas.</p>
+          </div>
+          <div class="proceso__paso">
+            <h3>2. Escuchamos en colectivo</h3>
+            <p>El equipo curador escucha cada envío en sesión conjunta. Respondemos siempre, incluso cuando la respuesta es "todavía no".</p>
+          </div>
+          <div class="proceso__paso">
+            <h3>3. Publicamos juntos</h3>
+            <p>Definimos arte, fecha y estrategia de lanzamiento contigo. El máster y los derechos siguen siendo tuyos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GÉNEROS -->
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="section__eyebrow">Territorio sonoro</p>
+            <h2>Seis géneros, una misma espesura</h2>
+          </div>
+          <a href="catalogo.html" class="btn btn--ghost desktop-solo">Ver catálogo completo →</a>
+        </div>
+
+        <div class="chips">
+          <span class="chip">Tropical bass</span>
+          <span class="chip">Cumbia digital</span>
+          <span class="chip">Ambient selva</span>
+          <span class="chip">Dub andino</span>
+          <span class="chip">Techno Caribe</span>
+          <span class="chip">Folk experimental</span>
+        </div>
+
+        <a href="catalogo.html" class="btn btn--primary">Explorar por género</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <div class="container">
+      <div class="pie__grid">
+        <div class="pie__marca">
+          <a href="index.html" class="marca">
+            <img src="img/marca.svg" alt="" width="32" height="32" />
+            <span>Selva Sonora</span>
+          </a>
+          <p>Netlabel independiente con base en Bucaramanga, Colombia. Publicamos música electro-tropical y experimental desde 2019.</p>
+        </div>
+
+        <div>
+          <h4>Explorar</h4>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="contacto.html">Envía tu demo</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Géneros</h4>
+          <ul>
+            <li><a href="catalogo.html">Tropical bass</a></li>
+            <li><a href="catalogo.html">Cumbia digital</a></li>
+            <li><a href="catalogo.html">Ambient selva</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="mailto:hola@selvasonora.co">hola@selvasonora.co</a></li>
+            <li><a href="contacto.html">Formulario de demos</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pie__legal">
+        <span>© 2026 Selva Sonora. Proyecto académico — SENA, Programación de Software.</span>
+        <span>Hecho a mano, mobile-first.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

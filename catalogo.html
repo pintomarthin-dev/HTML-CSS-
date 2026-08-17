@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo de artistas — Selva Sonora</title>
+  <meta name="description" content="Explora los artistas del catálogo de Selva Sonora, filtrados por género: tropical bass, cumbia digital, ambient selva, dub andino, techno Caribe y folk experimental." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <header class="top">
+    <div class="container top__bar">
+      <a href="index.html" class="marca">
+        <img src="img/marca.svg" alt="" width="32" height="32" />
+        <span>
+          Selva Sonora
+          <span class="marca__eyebrow">Netlabel · Bucaramanga</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav">
+        <a href="index.html">Inicio</a>
+        <a href="catalogo.html" aria-current="page">Catálogo</a>
+        <a href="contacto.html">Envía tu demo</a>
+        <a href="contacto.html#suscripcion" class="nav__cta">Suscribirme</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="section" style="padding-top: var(--space-4);">
+      <div class="container">
+        <p class="section__eyebrow">Catálogo</p>
+        <h1 style="font-size: clamp(2rem, 6vw, 3rem); max-width: 20ch;">Los cuerpos sonoros de la selva</h1>
+        <p style="max-width: 56ch;">
+          Veintiún artistas, seis territorios de género. Usa los filtros para moverte entre
+          ritmos: cada tarjeta indica el nombre del proyecto, su origen y su propuesta.
+        </p>
+
+        <div class="chips" role="group" aria-label="Filtrar artistas por género">
+          <button class="chip is-active" data-chip="todos" type="button">Todos</button>
+          <button class="chip" data-chip="tropical-bass" type="button">Tropical bass</button>
+          <button class="chip" data-chip="cumbia-digital" type="button">Cumbia digital</button>
+          <button class="chip" data-chip="ambient-selva" type="button">Ambient selva</button>
+          <button class="chip" data-chip="dub-andino" type="button">Dub andino</button>
+          <button class="chip" data-chip="techno-caribe" type="button">Techno Caribe</button>
+          <button class="chip" data-chip="folk-experimental" type="button">Folk experimental</button>
+        </div>
+
+        <div class="artistas">
+
+          <article class="artista" data-genero="tropical-bass">
+            <div class="caratula tono-1"><span>01</span></div>
+            <div class="artista__cuerpo">
+              <h3>Marea Alta</h3>
+              <p>Dúo de Cartagena que cruza percusión de champeta con bajos saturados de club.</p>
+              <div class="artista__tags"><span>Tropical bass</span><span>Cartagena</span></div>
+            </div>
+          </article>
+
+          <article class="artista" data-genero="cumbia-digital">
+            <div class="caratula tono-2"><span>02</span></div>
+            <div class="artista__cuerpo">
+              <h3>Gaita Sintética</h3>
+              <p>Proyecto solista que reconstruye la gaita colombiana con síntesis modular.</p>
+              <div class="artista__tags"><span>Cumbia digital</span><span>Bucaramanga</span></div>
+            </div>
+          </article>
+
+          <article class="artista" data-genero="ambient-selva">
+            <div class="caratula tono-3"><span>03</span></div>
+            <div class="artista__cuerpo">
+              <h3>Dosel</h3>
+              <p>Field recordings de bosques andinos procesados en capas largas y suspendidas.</p>
+              <div class="artista__tags"><span>Ambient selva</span><span>Manizales</span></div>
+            </div>
+          </article>
+
+          <article class="artista" data-genero="dub-andino">
+            <div class="caratula tono-4"><span>04</span></div>
+            <div class="artista__cuerpo">
+              <h3>Páramo Dub</h3>
+              <p>Ecos de dub jamaiquino con tiples y flautas de páramo grabadas en vivo.</p>
+              <div class="artista__tags"><span>Dub andino</span><span>Tunja</span></div>
+            </div>
+          </article>
+
+          <article class="artista" data-genero="techno-caribe">
+            <div class="caratula tono-5"><span>05</span></div>
+            <div class="artista__cuerpo">
+              <h3>Caney Machine</h3>
+              <p>Techno de club con muestras de tambora y tumbadoras grabadas en Barranquilla.</p>
+              <div class="artista__tags"><span>Techno Caribe</span><span>Barranquilla</span></div>
+            </div>
+          </article>
+
+          <article class="artista" data-genero="folk-experimental">
+            <div class="caratula tono-6"><span>06</span></div>
+            <div class="artista__cuerpo">
+              <h3>Bejuco</h3>
+              <p>Cuerdas andinas procesadas con pedales, entre el bambuco y la música concreta.</p>
+              <div class="artista__tags"><span>Folk experimental</span><span>Bogotá</span></div>
+            </div>
+          </article>
+
+          <article class="artista" data-genero="tropical-bass cumbia-digital">
+            <div class="caratula tono-1"><span>07</span></div>
+            <div class="artista__cuerpo">
+              <h3>Río Interior</h3>
+              <p>Cumbia acelerada con bajos de sound system, pensada para tarima y para altavoz de barrio.</p>
+              <div class="artista__tags"><span>Tropical bass</span><span>Cumbia digital</span></div>
+            </div>
+          </article>
+
+          <article class="artista" data-genero="ambient-selva dub-andino">
+            <div class="caratula tono-2"><span>08</span></div>
+            <div class="artista__cuerpo">
+              <h3>Guácharo</h3>
+              <p>Texturas de cueva y eco dub, inspiradas en el sonido del pájaro guácharo.</p>
+              <div class="artista__tags"><span>Ambient selva</span><span>Dub andino</span></div>
+            </div>
+          </article>
+
+          <article class="artista" data-genero="techno-caribe folk-experimental">
+            <div class="caratula tono-3"><span>09</span></div>
+            <div class="artista__cuerpo">
+              <h3>Tambora Digital</h3>
+              <p>Colectivo que mezcla tambora tradicional en vivo con secuencias de techno de club.</p>
+              <div class="artista__tags"><span>Techno Caribe</span><span>Folk experimental</span></div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="divisor" role="presentation"></div>
+
+    <section class="section">
+      <div class="container" style="text-align: center;">
+        <h2 style="max-width: 24ch; margin: 0 auto var(--space-2);">¿Tu proyecto suena distinto?</h2>
+        <p style="max-width: 46ch; margin: 0 auto var(--space-3);">Nos interesa lo que no cabe en una sola casilla. Cuéntanos qué estás haciendo.</p>
+        <a href="contacto.html" class="btn btn--primary">Enviar mi demo</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <div class="container">
+      <div class="pie__grid">
+        <div class="pie__marca">
+          <a href="index.html" class="marca">
+            <img src="img/marca.svg" alt="" width="32" height="32" />
+            <span>Selva Sonora</span>
+          </a>
+          <p>Netlabel independiente con base en Bucaramanga, Colombia. Publicamos música electro-tropical y experimental desde 2019.</p>
+        </div>
+
+        <div>
+          <h4>Explorar</h4>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="contacto.html">Envía tu demo</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Géneros</h4>
+          <ul>
+            <li><a href="catalogo.html">Tropical bass</a></li>
+            <li><a href="catalogo.html">Cumbia digital</a></li>
+            <li><a href="catalogo.html">Ambient selva</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="mailto:hola@selvasonora.co">hola@selvasonora.co</a></li>
+            <li><a href="contacto.html">Formulario de demos</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pie__legal">
+        <span>© 2026 Selva Sonora. Proyecto académico — SENA, Programación de Software.</span>
+        <span>Hecho a mano, mobile-first.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

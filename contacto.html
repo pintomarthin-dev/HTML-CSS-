@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="es">
+ <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Envía tu demo — Selva Sonora</title>
+  <meta
+   name="description"
+   content="Envía tu demo a Selva Sonora: completa el formulario con tus datos, género musical y mensaje para que el equipo curador escuche tu propuesta."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+   href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+   rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+ </head>
+ <body>
+  <header class="top">
+   <div class="container top__bar">
+    <a href="index.html" class="marca">
+     <img src="img/marca.svg" alt="" width="32" height="32" />
+     <span>
+      Selva Sonora
+      <span class="marca__eyebrow">Netlabel · Bucaramanga</span>
+     </span>
+    </a>
+
+    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+     <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav">
+     <a href="index.html">Inicio</a>
+     <a href="catalogo.html">Catálogo</a>
+     <a href="contacto.html" aria-current="page">Envía tu demo</a>
+     <a href="contacto.html#suscripcion" class="nav__cta">Suscribirme</a>
+    </nav>
+   </div>
+  </header>
+
+  <main>
+   <section class="section" style="padding-top: var(--space-4)">
+    <div class="container">
+     <p class="section__eyebrow">Contacto</p>
+     <h1 style="font-size: clamp(2rem, 6vw, 3rem); max-width: 18ch">
+      Cuéntanos qué está sonando
+     </h1>
+     <p style="max-width: 54ch">
+      Completa el formulario con al menos dos enlaces a tus pistas (Drive,
+      WeTransfer o SoundCloud privado). El equipo curador escucha cada envío y
+      responde siempre, incluso cuando la respuesta es "todavía no".
+     </p>
+
+     <div
+      style="display: grid; gap: var(--space-4); margin-top: var(--space-4)"
+      id="suscripcion"
+     >
+      <form class="formulario" id="formulario-demo" novalidate>
+       <div class="campo--fila">
+        <div class="campo">
+         <label for="nombre">Nombre o nombre artístico</label>
+         <input
+          type="text"
+          id="nombre"
+          name="nombre"
+          placeholder="Ej. Río Interior"
+          required
+          minlength="2"
+         />
+        </div>
+        <div class="campo">
+         <label for="correo">Correo electrónico</label>
+         <input
+          type="email"
+          id="correo"
+          name="correo"
+          placeholder="tu@correo.com"
+          required
+         />
+        </div>
+       </div>
+
+       <div class="campo--fila">
+        <div class="campo">
+         <label for="ciudad">Ciudad</label>
+         <input
+          type="text"
+          id="ciudad"
+          name="ciudad"
+          placeholder="Ej. Bucaramanga"
+          required
+         />
+        </div>
+        <div class="campo">
+         <label for="genero">Género principal</label>
+         <select id="genero" name="genero" required>
+          <option value="" disabled selected>Selecciona un género</option>
+          <option value="tropical-bass">Tropical bass</option>
+          <option value="cumbia-digital">Cumbia digital</option>
+          <option value="ambient-selva">Ambient selva</option>
+          <option value="dub-andino">Dub andino</option>
+          <option value="techno-caribe">Techno Caribe</option>
+          <option value="folk-experimental">Folk experimental</option>
+          <option value="otro">Otro / no encaja en una sola casilla</option>
+         </select>
+        </div>
+       </div>
+
+       <div class="campo">
+        <label for="enlaces">Enlaces a tus pistas</label>
+        <input
+         type="text"
+         id="enlaces"
+         name="enlaces"
+         placeholder="https://"
+         required
+        />
+       </div>
+
+       <div class="campo">
+        <label for="mensaje">Cuéntanos sobre tu propuesta</label>
+        <textarea
+         id="mensaje"
+         name="mensaje"
+         placeholder="¿De dónde viene tu sonido? ¿Qué buscas con este lanzamiento?"
+         required
+         minlength="10"
+        ></textarea>
+       </div>
+
+       <label class="campo-check">
+        <input type="checkbox" id="acepto" name="acepto" required />
+        <span
+         >Confirmo que la música enviada es de mi autoría (o cuento con los
+         permisos necesarios) y acepto ser contactado por Selva Sonora.</span
+        >
+       </label>
+
+       <button type="submit" class="btn btn--primary btn--block">
+        Enviar demo
+       </button>
+       <p class="form-nota">Respondemos en un máximo de 10 días hábiles.</p>
+
+       <div class="form-estado" id="form-estado" role="status"></div>
+      </form>
+
+      <div>
+       <div class="info-grid" style="margin-top: 0">
+        <div class="info-card">
+         <h3>Correo directo</h3>
+         <p><a href="mailto:hola@selvasonora.co">hola@selvasonora.co</a></p>
+        </div>
+        <div class="info-card">
+         <h3>Horario de escucha</h3>
+         <p>Martes y jueves, 3:00 – 6:00 p.m. (hora Colombia)</p>
+        </div>
+        <div class="info-card">
+         <h3>Sede</h3>
+         <p>Bucaramanga, Santander, Colombia</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+  </main>
+
+  <footer class="pie">
+   <div class="container">
+    <div class="pie__grid">
+     <div class="pie__marca">
+      <a href="index.html" class="marca">
+       <img src="img/marca.svg" alt="" width="32" height="32" />
+       <span>Selva Sonora</span>
+      </a>
+      <p>
+       Netlabel independiente con base en Bucaramanga, Colombia. Publicamos
+       música electro-tropical y experimental desde 2019.
+      </p>
+     </div>
+
+     <div>
+      <h4>Explorar</h4>
+      <ul>
+       <li><a href="index.html">Inicio</a></li>
+       <li><a href="catalogo.html">Catálogo</a></li>
+       <li><a href="contacto.html">Envía tu demo</a></li>
+      </ul>
+     </div>
+
+     <div>
+      <h4>Géneros</h4>
+      <ul>
+       <li><a href="catalogo.html">Tropical bass</a></li>
+       <li><a href="catalogo.html">Cumbia digital</a></li>
+       <li><a href="catalogo.html">Ambient selva</a></li>
+      </ul>
+     </div>
+
+     <div>
+      <h4>Contacto</h4>
+      <ul>
+       <li><a href="mailto:hola@selvasonora.co">hola@selvasonora.co</a></li>
+       <li><a href="contacto.html">Formulario de demos</a></li>
+      </ul>
+     </div>
+    </div>
+
+    <div class="pie__legal">
+     <span
+      >© 2026 Selva Sonora. Proyecto académico — Programación de Software.</span
+     >
+    </div>
+   </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+ </body>
+</html>
